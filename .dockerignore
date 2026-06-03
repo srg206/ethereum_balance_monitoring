@@ -1,0 +1,7 @@
+bin/
+.git/
+.env
+*.log
+walletmon-state.json
+*.tmp
+README.md

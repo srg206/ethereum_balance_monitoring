@@ -1,0 +1,13 @@
+# Build artifacts
+/bin/
+/walletmon
+/etherium_monitoring
+
+# Local config & secrets — never commit your RPC keys
+.env
+
+# Runtime state and logs
+*.log
+walletmon-state.json
+*.tmp
+.walletmon-state-*.tmp
